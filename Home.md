@@ -1,1 +1,1 @@
-Welcome to The Alpha Game Wiki
+Краткое описание игры, сюжета и фич будут позже
