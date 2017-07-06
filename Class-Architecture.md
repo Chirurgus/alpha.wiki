@@ -1,1 +1,0 @@
-This is how the classes are orgonized in this project.
